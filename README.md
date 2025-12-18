@@ -1,55 +1,57 @@
 # Slooze Frontend – Commodities Management System
 
-This project is a **React + Vite frontend application** built as part of the **Slooze Take-Home Challenge**.  
-It demonstrates **authentication, role-based access control, protected routes, and product management UI**.
+A **React + Vite frontend application** built as part of the **Slooze Take-Home Challenge**.  
+This project demonstrates **authentication, role-based access control, protected routes**, and a clean **commodities management UI**.
 
 ---
 
 ## 🚀 Features
 
 ### 🔐 Authentication
-- Login using role selection
-- Session handled using React Context API
+- Role-based login (Manager / Store Keeper)
+- Session handling using **React Context API**
 
-### 👥 Role-Based Access
-- **Manager**
-  - Can access Dashboard
-  - Can view Products
-- **Store Keeper**
-  - Can view Products only
-  - Restricted from Dashboard
+### 👥 Role-Based Access Control
+**Manager**
+- Access to Dashboard
+- View Products
+
+**Store Keeper**
+- View Products only
+- Restricted from Dashboard
 
 ### 🛡 Protected Routes
 - Unauthorized users are redirected
-- Role-based route protection using `react-router-dom`
+- Role-based route protection using **react-router-dom**
 
-### 📦 Products
+### 📦 Products Management
 - Products loaded from mock data
-- Clean and simple UI
+- Simple and readable product listing UI
 
-### 🎨 UI
+### 🎨 UI & UX
 - Light / Dark mode support
 - Responsive layout
-- Navbar navigation
+- Navigation bar for easy access
 
 ---
 
 ## 🛠 Tech Stack
-- React
-- Vite
-- React Router DOM
-- Context API
-- HTML, CSS, JavaScript
+- **React**
+- **Vite**
+- **React Router DOM**
+- **Context API**
+- **HTML, CSS, JavaScript**
 
 ---
 
 ## 📂 Project Structure
-
 src/
 ├── components/
+│ ├── Navbar.jsx
 │ └── ProtectedRoute.jsx
 ├── context/
-│ └── AuthContext.jsx
+│ ├── AuthContext.jsx
+│ └── ThemeContext.jsx
 ├── data/
 │ └── products.js
 ├── pages/
@@ -58,33 +60,41 @@ src/
 │ └── Products.jsx
 ├── App.jsx
 ├── main.jsx
-├── index.css
+└── index.css
+
+yaml
+Copy code
 
 ---
 
 ## ▶️ Run Locally
-
 ```bash
 npm install
 npm run dev
-http://localhost:5173
-🌐 Routes
-Route	Access
+Open: http://localhost:5173
+
+🌐 Routes & Access
+Route	Access Level
 /	Login
 /dashboard	Manager only
 /products	Authenticated users
-👤 Roles
-Role	Access
+
+👤 Roles Summary
+Role	Permissions
 Manager	Dashboard + Products
-Store Keeper	Products
+Store Keeper	Products only
+
 📌 Notes
+Backend APIs are mocked, as allowed in the challenge
 
-Backend APIs are mocked as allowed in the challenge
+Focus is on frontend architecture, security, and UX
 
-Focus is on frontend architecture and role-based access
+Built with scalability and clean code practices in mind
 
 👨‍💻 Author
-
 Mohamed Gani
 B.Sc Computer Science
-Full Stack Developer (Fresher)
+Frontend / Full Stack Developer (Fresher)
+
+📧 ganihasan43@gmail.com
+🌍 Chennai, India
